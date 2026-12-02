@@ -1,0 +1,6 @@
+{
+  "collection_id": "avalanche_jb_photography",
+  "repo": "jbg-avalanche-jb-photography",
+  "holds": ["promo/avalanche_jb_photography/", "promo_banner/avalanche_jb_photography/"],
+  "map": "jackbeatnic.github.io: data/board_hosts.json"
+}
